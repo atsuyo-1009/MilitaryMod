@@ -1,5 +1,5 @@
 type: OreBlock
-variants: 1
+variants: 3
 size:1
 itemDrop: mod-lead
 oreThreshold: 1
